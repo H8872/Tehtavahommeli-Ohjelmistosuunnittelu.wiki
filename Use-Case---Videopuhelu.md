@@ -15,8 +15,9 @@ Käyttäjäroolit
     rooli 2 Lemmikki
 
 Esitiedot/ehdot
-  
-    Käyttäjä on laittanut päätelaitteensa päälle/kirjautunut palveluun (appsi/verkkosivut)
+   1. Käyttäjä on ostanut PetCapsulen & tuonut sen kotiin.
+   2. Käyttäjällä on käytössään tietokone/älypuhelin.
+   3. Käyttäjä on laittanut päätelaitteensa päälle/kirjautunut palveluun (appsi/verkkosivut)
     
 Käyttötapauksen kuvaus
 
