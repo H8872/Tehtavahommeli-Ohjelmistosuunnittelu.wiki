@@ -5,3 +5,4 @@ Vaatimukset sitte tehään tyylillä
 - Vaatimus: info vaatimuksesta
  > Ominaisuus: jos nyt siihen liittyy joku tietty ominaisuus
 
+jö
