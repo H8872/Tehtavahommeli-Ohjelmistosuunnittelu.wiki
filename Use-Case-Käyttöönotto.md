@@ -11,6 +11,10 @@ Laatija Laine
     Päiväys 11.2.-16
     Prosessi Käyttöönotto
 
+Käyttäjäroolit
+
+    rooli 1. Käyttäjä
+
 Esitiedot/Ehdot
 
     1. Käyttäjä on ostanut PetCapsulen ja tuonut sen kotiin.
