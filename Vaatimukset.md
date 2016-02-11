@@ -8,6 +8,9 @@
 - Vaatimus: Käyttäjä voi vaihtaa unohtuneen salasanan sähköpostin kautta 
  > Ominaisuus: Vaihda unohtunut salasana
 
+- Vaatimus: Käyttäjä voi käyttää rekisteröitymiseen tietokonetta tai älypuhelinta
+- Vaatimus: Käyttäjällä voi olla monta lemmikkiä samalla käyttäjätilillä
+
 
 
 ##Karhunen
