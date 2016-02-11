@@ -35,3 +35,7 @@ Poikkeukset
     "3."B: Ei internet yhteyttä
      > Ohjelma kertoo että internet yhteys pakollinen, eikä anna rekisteröidä
      > Jos jo kerran kirjauduttu sisään, voi päästää sisään ja näyttää ja muuttaa käyttäjän/lemmikin tietoja(päivittää seuraavalla kun yhteys muodostetaan)
+
+Lopputulos
+
+    Käyttäjällä on tili PetCapsule pilvipalvelussa
