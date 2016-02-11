@@ -21,11 +21,14 @@ Käyttötapauksen kuvaus
     1.a Käyttäjä lataa puhelimeensa PetCapsule apin
     1.b Käyttäjä lataa tietokoneelle PetCapsule ohjelman
     2. Käyttäjä käynnistää ohjelman/apin
-    3. Käyttäjää pyydetään krekisteröimään uusi tili
+    3. Käyttäjää pyydetään rekisteröimään uusi tili
     4. Käyttäjä antaa tietonsa
+    5. Käyttäjä antaa lemmikin/lemmikkien tiedot
+    6. Ohjelma kirjaa Käyttäjän automaattisesti sisään ja on valmis käyttämään PetCapsule ohjelmaa
 
 Poikkeukset
 
     "3.": Käyttäjällä on jo PetCapsule tili 
      > "Rekisteröidy"-painikkeen alla "Minulla on jo tili"-painike, josta Käyttäjä voi kirjautua sisään vanhoilla tunnuksilla
-     > Siirry kohtaan x.
+     > Ohjelma kysyy haluaako tuoda vanhoja lemmikkejä ohjelman tietoihin ja/tai lisätä uusia lemmikkejä
+     > Siirry kohtaa 6.
