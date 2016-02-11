@@ -1,6 +1,6 @@
 Welcome to the Tehtavahommeli wiki!
 
-###v BTW tiatoa ja sillee ryhmälääsille v
+###v BTW tiatoa n stuffs ryhmälääsille v
 
 Vaatimukset 'Vaatimukset'-sivulle sitte tehään tyylillä
 
