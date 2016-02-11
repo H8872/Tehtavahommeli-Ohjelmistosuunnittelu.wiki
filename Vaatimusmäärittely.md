@@ -82,16 +82,16 @@ Tunnistetut asiakasprofiilit
 
 Esimerkkejä! korvatkaa
 
-  * Asiakas 1, Mauno Mainio, 67, eläkeläinen, Vierumäki, kotosin Pohjois-Savosta (Matematiikan opettaja)
-  * Asiakas 2, Riku Rikas, 30, IT Yrittäjä, asuinpaikka tuntematon, kotoisin nomands land 
+  * Asiakas 1, Jarno Purnu, 28, B2B projektimyyjänä KS-Wastemanagement jätepalvelussa, eri paikkakunnat (tradenomi)
+  * Asiakas 2, Simo Selin, 55, OKM, ELY-keskus, KS-Liitto, asuu kaupungissa (erityisasiantuntija)
   * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-  * Asiakas 4, John Rambu, 55, tuntematon, Helsinki, (Bad Man)
+
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
   * [Linkki asiakasprofiiliin 1](profiili 1)
-  * [Linkki asiakasprofiiliin 2](profiili 2)
-  * [Linkki asiakasprofiiliin 3](profiili 3)
+  * [Linkki asiakasprofiiliin 3](profiili 2)
+  * [Linkki asiakasprofiiliin 2](profiili 3)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
