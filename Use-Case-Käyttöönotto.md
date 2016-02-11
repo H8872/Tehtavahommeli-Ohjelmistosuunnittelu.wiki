@@ -26,4 +26,4 @@ Käyttötapauksen kuvaus
 
 Poikkeukset
 
-    P1 '3.': Käyttäjällä on jo PetCapsule tili > "Rekisteröidy"-painikkeen alla "Minulla on jo tili"-painike, josta Käyttäjä voi kirjautua sisään vanhoilla tunnuksilla
+    P"3.": Käyttäjällä on jo PetCapsule tili > "Rekisteröidy"-painikkeen alla "Minulla on jo tili"-painike, josta Käyttäjä voi kirjautua sisään vanhoilla tunnuksilla
