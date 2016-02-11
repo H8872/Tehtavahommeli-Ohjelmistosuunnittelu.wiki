@@ -4,11 +4,11 @@ Dokumentin versionumero 0.1
 
 ### Materiaalin luokittelu
 
-Salattu/Julkinen
+Julkinen
 
 ### Oikeudet
 
-Kuka omistaa dokumentin?
+PetCapsule Oy
 
 
 
