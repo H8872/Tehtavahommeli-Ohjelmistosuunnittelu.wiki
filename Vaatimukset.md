@@ -1,7 +1,8 @@
 ##Laine
 - Ominaisuus: Kirjaudu sisään
 - Ominaisuus: Rekisteröidy
-- Vaatimus:
+- Vaatimus: Käyttäjä voi vaihtaa unohtuneen salasanan sähköpostin kautta
+- Ominaisuus: Vaihda unohtunut salasana
 
 
 ##Karhunen
