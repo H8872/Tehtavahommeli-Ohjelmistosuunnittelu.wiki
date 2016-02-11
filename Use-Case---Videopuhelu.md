@@ -8,16 +8,19 @@ Laatija KihtiKarhunen
 Päiväys 11.2.-16
 Prosessi Videopuhelu
 
-**Käyttäjäroolit **
+Käyttäjäroolit
+
     rooli 1 Käyttäjä
     rooli 2 Lemmikki
 
 **Esitiedot/ehdot**
+
    1. Käyttäjä on ostanut PetCapsulen & tuonut sen kotiin.
    2. Käyttäjällä on käytössään tietokone/älypuhelin.
    3. Käyttäjä on laittanut päätelaitteensa päälle/kirjautunut palveluun (appsi/verkkosivut)
     
 **Käyttötapauksen kuvaus**
+
     1. Käyttäjä siirtyy videopuheluun appsissa/verkkosivuilla
     2. Käyttäjä valitsee lemmikin käytössä olevan päätelaitteen (petcapsule)
     3. Käyttäjä aloittaa puhelun
@@ -26,10 +29,12 @@ Prosessi Videopuhelu
     6. Käyttäjä sulkee sovelluksen/poistuu verkkosivuilta
 
 **Poikkeukset**
+
     - Käyttäjä valitsee videopalvelun, mutta kameraa ei ole liitetty PetCapsuleen.
     - Ei internet yhteyttä, sovellus kertoo että internet yhteys pakollinen.
     - Sovellus/verkkosivut huollossa/kaatuneet ja palvelu ei ole käytettävissä.
     - Yhteys heikko tms, palvelu toimii mutta hitaasti. (voi aiheutua mielipahaa)
  
 **Lopputulos**
+
     - Puhelu suoritettu onnistuneesti. 
