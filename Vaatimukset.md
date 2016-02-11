@@ -6,7 +6,7 @@
 - > Ominaisuus: Kirjaudu sisään
 
 - Vaatimus: Käyttäjä voi vaihtaa unohtuneen salasanan sähköpostin kautta 
-- > Ominaisuus: Vaihda unohtunut salasana
+ > Ominaisuus: Vaihda unohtunut salasana
 
 
 
