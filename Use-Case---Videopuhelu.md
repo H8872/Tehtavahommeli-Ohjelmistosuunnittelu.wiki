@@ -29,10 +29,10 @@ Käyttötapauksen kuvaus
 Poikkeukset
 
     - Käyttäjä valitsee videopalvelun, mutta kameraa ei ole liitetty PetCapsuleen.
-    - Yhteys heikko tms, palvelu toimii mutta hitaasti. (voi aiheuttaa mielipahaa)
-    - Sovellus/verkkosivut huollossa/kaatuneet ja palvelu ei ole käytettävissä.
     - Ei internet yhteyttä, sovellus kertoo että internet yhteys pakollinen.
-
+    - Sovellus/verkkosivut huollossa/kaatuneet ja palvelu ei ole käytettävissä.
+    - Yhteys heikko tms, palvelu toimii mutta hitaasti. (voi aiheutua mielipahaa)
+ 
 Lopputulos
 
       Puhelu suoritettu onnistuneesti. 
