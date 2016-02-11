@@ -90,8 +90,8 @@ Esimerkkejä! korvatkaa
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
   * [Linkki asiakasprofiiliin 1](profiili 1)
-  * [Linkki asiakasprofiiliin 3](profiili 2)
   * [Linkki asiakasprofiiliin 2](profiili 3)
+  * [Linkki asiakasprofiiliin 3](profiili 2)
 
 
 ## Sidosryhmäkartta (Stakeholder map)
