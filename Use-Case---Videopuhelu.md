@@ -1,6 +1,6 @@
 # Videopuhelu
 
-![](https://www.lucidchart.com/publicSegments/view/82200e02-4d75-4f24-9aa8-c11d52218a25/image.png)
+![](https://www.lucidchart.com/publicSegments/view/58dc9cea-72dd-4932-855f-b3f0ffbd5684/image.png)
 
 Yleiskuvaus käyttäjän suorittamasta videopuhelusta päätelaitteiden välillä. 
 
