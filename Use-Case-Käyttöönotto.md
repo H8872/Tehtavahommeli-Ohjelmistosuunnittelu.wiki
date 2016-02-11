@@ -28,7 +28,10 @@ Käyttötapauksen kuvaus
 
 Poikkeukset
 
-    "3.": Käyttäjällä on jo PetCapsule tili 
+    "3."A: Käyttäjällä on jo PetCapsule tili 
      > "Rekisteröidy"-painikkeen alla "Minulla on jo tili"-painike, josta Käyttäjä voi kirjautua sisään vanhoilla tunnuksilla
      > Ohjelma kysyy haluaako tuoda vanhoja lemmikkejä ohjelman tietoihin ja/tai lisätä uusia lemmikkejä
      > Siirry kohtaa 6.
+    "3."B: Ei internet yhteyttä
+     > Ohjelma kertoo että internet yhteys pakollinen, eikä anna rekisteröidä
+     > Jos jo kerran kirjauduttu sisään, voi päästää sisään ja näyttää ja muuttaa käyttäjän/lemmikin tietoja(päivittää seuraavalla kun yhteys muodostetaan)
