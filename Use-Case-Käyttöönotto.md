@@ -13,7 +13,7 @@ Laatija Laine
 
 Käyttäjäroolit
 
-    rooli 1. Käyttäjä
+    rooli 1 Käyttäjä
 
 Esitiedot/Ehdot
 
