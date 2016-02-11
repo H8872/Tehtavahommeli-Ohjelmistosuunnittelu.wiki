@@ -16,7 +16,7 @@ Käyttäjäroolit
 
 Esitiedot/ehdot
   
-    Käyttäjä on laittanut päätelaitteensa päälle ja kirjautunut palveluun. (appsi/verkkosivut)
+    Käyttäjä on laittanut päätelaitteensa päälle/kirjautunut palveluun (appsi/verkkosivut)
     
 Käyttötapauksen kuvaus
 
