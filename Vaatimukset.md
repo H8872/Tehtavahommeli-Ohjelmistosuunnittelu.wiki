@@ -23,4 +23,10 @@
 - Vaatimus: Käyttäjän kyettävä soittamaan videopuhelu
 > Ominaisuus: Aloittaa puhelun painikkeesta
 
+- Vaatimus: Käyttäjän kyettävä lopettamaan videopuhelu
+> Ominaisuus: Lopettaa puhelun painikkeesta
+
+- Vaatimus: Käyttäjä voi kirjautua ulos jo kirjautuneella tilillä
+ > Ominaisuus: Kirjaudu ulos
+
 ##Kuusjärvi
