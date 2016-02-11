@@ -1,10 +1,6 @@
 Welcome to the Tehtavahommeli wiki!
 
-
-
-
-
-BTW tiatoa ja sillee
+##BTW tiatoa ja sillee
 
 Vaatimukset sitte tehään tyylillä
 
