@@ -8,3 +8,5 @@ Vaatimukset 'Vaatimukset'-sivulle sitte tehään tyylillä
  > Ominaisuus: jos nyt siihen liittyy joku tietty ominaisuus
 
 - 
+
+Ja sitte kootaan ne johonki mihinkä ne kuuluu sillee
