@@ -3,7 +3,7 @@
  > Ominaisuus: Rekisteröidy
 
 - Vaatimus: Käyttäjä voi kirjautua sisään jo rekisteröityneellä tilillä
- > Ominaisuus: Kirjaudu sisää
+ > Ominaisuus: Kirjaudu sisään
 
 - Vaatimus: Käyttäjä voi vaihtaa unohtuneen salasanan sähköpostin kautta 
  > Ominaisuus: Vaihda unohtunut salasana
