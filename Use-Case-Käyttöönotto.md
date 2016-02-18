@@ -22,6 +22,7 @@ Esitiedot/Ehdot
 
 Käyttötapauksen kuvaus
 
+    0. Käyttäjä katsoo laatikkoa ja näkee ohjeen ladata ohjelman Petcapsulen nettisivuilta tai QR-koodilla puhelimeen
     1.a Käyttäjä lataa puhelimeensa PetCapsule apin
     1.b Käyttäjä lataa tietokoneelle PetCapsule ohjelman
     2. Käyttäjä käynnistää ohjelman/apin
