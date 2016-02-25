@@ -79,3 +79,37 @@ Poikkeukset
 Lopputulos
 
     Käyttäjä on kirjautunut sisään palveluun
+
+##Muuttaa tietoja
+
+Yleiskuvaus kun Käyttäjä lisää/muuttaa tietoja 
+
+Laatija Laine
+
+    Päiväys 25.2.-16
+    Prosessi Käyttöönotto
+
+Käyttäjäroolit
+
+    rooli 1 Käyttäjä
+
+Esitiedot/Ehdot
+
+    1. Käyttäjä on rekisteröitynyt palveluun
+    2. Käyttäjällä on käytössään tietokone/älypuhelin.
+    3. Käyttäjä on asentanut PetCapsule ohjelman ja kirjautunut sisään
+
+Käyttötapauksen kuvaus
+
+    0. 
+    
+
+Poikkeukset
+
+    "0.": Käyttäjällä ei ole PetCapsule ohjelmaa > Käyttäjä asentaa ohjelman koneelle/puhelimelle
+    "2."a: Käyttäjä antaa väärän salasanan / unohtanut salasanan > Paina 'Unohtuiko salasana'-nappia ja anna tiliin sidottu sähköposti osoite
+    "2."b: Annettua sähköpostia ei ole sidottu mihinkään tiliin > Ohjelma ilmoittaa käyttäjälle, ja pyytää tarkastaamaan sähköpostin
+
+Lopputulos
+
+    Käyttäjä on kirjautunut sisään palveluun
