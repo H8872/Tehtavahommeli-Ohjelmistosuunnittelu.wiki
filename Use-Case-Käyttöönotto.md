@@ -1,6 +1,6 @@
 ##Käyttöönotto
 
-![](https://www.lucidchart.com/publicSegments/view/1ef27e26-f3ff-44db-8903-2c3ea3072336/image.png)
+![](https://www.lucidchart.com/publicSegments/view/687d3aca-da8d-4c0a-b7d0-9fc1a608f3b9/image.jpeg)
 
 ##Rekisteröi tilin
 
