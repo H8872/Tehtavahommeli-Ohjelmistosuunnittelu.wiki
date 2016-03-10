@@ -18,7 +18,7 @@
 > Ominaisuus: Kirjaudu sisään appsin tai verkkosivun kautta
 
 - Vaatimus: Käyttäjällä voi olla monta lemmikkiä samalla käyttäjätilillä
-> Ominaisuus: Valitsee listalta haluamansa "accauntin"
+> Ominaisuus: Valitsee listalta haluamansa "accountin"
 
 - Vaatimus: Käyttäjän kyettävä soittamaan videopuhelu
 > Ominaisuus: Aloittaa puhelun painikkeesta
