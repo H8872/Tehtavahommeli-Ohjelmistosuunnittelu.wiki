@@ -1,6 +1,6 @@
 # Videopuhelu
 
-![](http://i.imgur.com/ZaLh4W7.png)
+![](http://i.imgur.com/15q1IsT.png)
 
 Yleiskuvaus käyttäjän suorittamasta videopuhelusta päätelaitteiden välillä. 
 
