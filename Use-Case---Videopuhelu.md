@@ -8,10 +8,6 @@ Laatija KihtiKarhunen
 Päiväys 11.2.-16
 Prosessi Videopuhelu
 
-Käyttäjäroolit
-
-    rooli 1 Käyttäjä
-    rooli 2 Lemmikki
 
 **Esitiedot/ehdot**
 
