@@ -18,9 +18,9 @@ esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumise
 
 ### Linkit
 
-  * Vaatimus: [REQID00001]() Käyttäjän pitää tehdä oma tili, jotta voi käyttää PetCapsulen ominaisuuksia
-  * Käyttötapaus: [UCKirjautuu sisään]()
-  * Ominaisuus: [Kirjautuminen]()
+  * Vaatimus: [REQID00001](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Vaatimukset#laine) Käyttäjän pitää tehdä oma tili, jotta voi käyttää PetCapsulen ominaisuuksia
+  * Käyttötapaus: [UCKirjautuu sisään](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Use-Case-K%C3%A4ytt%C3%B6%C3%B6notto#kirjautuu-sis%C3%A4%C3%A4n)
+  * Ominaisuus: [Kirjautuminen](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Use-Case-K%C3%A4ytt%C3%B6%C3%B6notto#kirjautuu-sis%C3%A4%C3%A4n)
 
 ### Alkutilanne (Pre-state): 
 
