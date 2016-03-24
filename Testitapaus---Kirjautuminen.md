@@ -1,14 +1,12 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: NarsuMan
-  * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Testitapauksen suunnittelija: Laine
+  * Testitapauksen hyväksyjä: -
+  * Luontipvm : 24.3.2016
 
 ### Päivityshistoria
 
-* versio 1.1 - 22.03.2016 - Tarhytti - pohjaan tehty kosmeettisia muutoksia
-* versio 1.0 - 24.12.2015 - Tarhytti - testitapaus hyväksytty
-* versio 0.1 - 26.06.2015 - Narsuman - testitapaus luotu
+* versio 0.1 - 24.3.2016 - Laine - testitapaus luotu
 
 ### Testin kuvaus
 
@@ -20,28 +18,28 @@ esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumise
 
 ### Linkit
 
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Vaatimus: [REQID00001]() Käyttäjän pitää tehdä oma tili, jotta voi käyttää PetCapsulen ominaisuuksia
+  * Käyttötapaus: [UCKirjautuu sisään]()
+  * Ominaisuus: [Kirjautuminen]()
 
 ### Alkutilanne (Pre-state): 
 
-esim: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
+Palvelu saavutettavissa, kirjautumistunnus luotu
 
 ### Testiaskeleet (Test Steps)
 
-esim
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
- 1. Aseta palvelun kuormitus
- 2. Mittaa kirjaantumiseen kuluva aika
+Toista seuraavat testiaskeleet
+ 1. Anna rekisteröityneen tilin tunnus ja salasana
+ 2. Kirjaudu sisään
  3. Kirjaudu ulos palvelusta
+ 4. Anna väärä tilin tunnus ja random salasana
+ 5. 
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * *Huomioi:* Kirjautumisen aikana näyttö ei välky
+ * *Huomioi:* Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
+ * *Huomioi:* Tervetuloviesti ilmestyy välittömästi (alle 1s)
 
 ### Testin lopputilanne (End-State)
 
