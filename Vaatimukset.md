@@ -1,14 +1,14 @@
 ##Laine
-- Vaatimus: Käyttäjän pitää tehdä oma tili, jotta voi käyttää PetCapsulen ominaisuuksia
+- VaatimusID0001: Käyttäjän pitää tehdä oma tili, jotta voi käyttää PetCapsulen ominaisuuksia
  > Ominaisuus: Rekisteröidy
 
-- Vaatimus: Käyttäjä voi kirjautua sisään jo rekisteröityneellä tilillä
+- VaatimusID0002: Käyttäjä voi kirjautua sisään jo rekisteröityneellä tilillä
  > Ominaisuus: Kirjaudu sisään
 
-- Vaatimus: Käyttäjä voi vaihtaa unohtuneen salasanan sähköpostin kautta 
+- VaatimusID0003: Käyttäjä voi vaihtaa unohtuneen salasanan sähköpostin kautta 
  > Ominaisuus: Vaihda unohtunut salasana
 
-- Vaatimus: Käyttäjä voi käyttää rekisteröitymiseen tietokonetta tai älypuhelinta
+- VaatimusID0004: Käyttäjä voi käyttää rekisteröitymiseen tietokonetta tai älypuhelinta
 - Vaatimus: Käyttäjällä voi olla monta lemmikkiä samalla käyttäjätilillä
 
 
