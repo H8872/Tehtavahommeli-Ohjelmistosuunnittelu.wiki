@@ -10,11 +10,11 @@
 
 ### Testin kuvaus
 
-esim: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Tarkista että kirjautuminen toimii oikein
 
 ### Testin tavoite
 
-esim: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Tarkistetaan, että palveluun kirjautuminen toimii oikein antamalla rekisteröidyn tilin tiedot ja rekisteröimättömät tiedot
 
 ### Linkit
 
