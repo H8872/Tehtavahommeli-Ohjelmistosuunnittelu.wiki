@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : TCID0001
 
   * Testitapauksen suunnittelija: Laine
   * Testitapauksen hyväksyjä: -
@@ -43,10 +43,9 @@ Toista seuraavat testiaskeleet
 
 ### Testin lopputilanne (End-State)
 
-esim.
- - Jokainen kirjaantuminen onnistui
+ - Laillinen kirjaantuminen onnistui
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
+PASS Laillinen kirjautuminen onnistui, laiton epäonnistui
+FAIL Laillinen kirjautuminen onnistui tai laiton onnistui
