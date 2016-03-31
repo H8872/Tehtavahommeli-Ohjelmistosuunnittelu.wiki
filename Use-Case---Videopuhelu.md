@@ -34,3 +34,75 @@ Prosessi Videopuhelu
 **Lopputulos**
 
     - Puhelu suoritettu onnistuneesti. 
+
+##Kirjautuu sisään
+
+Yleiskuvaus kun Käyttäjä kirjautuu palveluun sisään
+
+Laatija Karhunen
+
+    Päiväys 31.3.-16
+    Prosessi Videopuhelu
+
+Käyttäjäroolit
+
+    rooli 1 Käyttäjä
+
+Esitiedot/Ehdot
+
+    1. Käyttäjä on rekisteröitynyt palveluun
+    2. Käyttäjällä on käytössään tietokone/älypuhelin.
+
+Käyttötapauksen kuvaus
+
+    0. Käyttäjä käynnistää ohjelman/apin
+    1. Ohjelma kysyy onko aikaisempaa tiliä
+    2. Käyttäjä valitsee 'on' ja antaa tilin sähköpostin ja salasanan
+    
+
+Poikkeukset
+
+    "0.": Käyttäjällä ei ole PetCapsule ohjelmaa > Käyttäjä asentaa ohjelman koneelle/puhelimelle
+    "2."a: Käyttäjä antaa väärän salasanan / unohtanut salasanan > Paina 'Unohtuiko salasana'-nappia ja anna tiliin sidottu sähköposti osoite
+    "2."b: Annettua sähköpostia ei ole sidottu mihinkään tiliin > Ohjelma ilmoittaa käyttäjälle, ja pyytää tarkastaamaan sähköpostin
+
+Lopputulos
+
+    Käyttäjä on kirjautunut sisään palveluun
+
+##Soittaa videopuhelun
+
+Yleiskuvaus kun Käyttäjä soittaa videopuhelun
+
+Laatija Karhunen
+
+    Päiväys 31.3.-16
+    Prosessi Videopuhelu
+
+Käyttäjäroolit
+
+    rooli 1 Käyttäjä
+
+Esitiedot/Ehdot
+
+    1. Käyttäjä on rekisteröitynyt palveluun
+    2. Käyttäjällä on käytössään tietokone/älypuhelin.
+    3. Käyttäjä on asentanut PetCapsule ohjelman ja kirjautunut sisään
+    4. Käyttäjä menee valikosta aloita videopuhelu kohtaan
+    5. Käyttäjä valitsee listasta halutun "kohteen" ja aloittaa videopuhelun
+    6. Käyttäjä päättää puhelun painikkeesta lopeta puhelu.
+
+Käyttötapauksen kuvaus
+
+    0. 
+    
+
+Poikkeukset
+
+    "0.": Käyttäjällä ei ole PetCapsule ohjelmaa > Käyttäjä asentaa ohjelman koneelle/puhelimelle
+    "2."a: Käyttäjä antaa väärän salasanan / unohtanut salasanan > Paina 'Unohtuiko salasana'-nappia ja anna tiliin sidottu sähköposti osoite
+    "2."b: Annettua sähköpostia ei ole sidottu mihinkään tiliin > Ohjelma ilmoittaa käyttäjälle, ja pyytää tarkastaamaan sähköpostin
+
+Lopputulos
+
+    Käyttäjä on kirjautunut sisään palveluun
