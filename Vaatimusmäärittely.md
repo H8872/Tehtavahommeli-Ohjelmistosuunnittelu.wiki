@@ -131,18 +131,15 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
-* lorem ipsum
 * Blue Print-kuva ?
 
 
 ### Asiakaspolku tuotteen takuukorjaus [asiakasprofiili_2] näkökulmasta
 
-* lorem ipsum
 * Blue Print-kuva ?
 
-### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
+### Asiakaspolku videopuhelun soittaminen [asiakasprofiili_3] näkökulmasta
 
-* lorem ipsum
 * [ Blue print](https://www.lucidchart.com/publicSegments/view/eab9284a-bb56-40b0-bd3b-a09e18453af1/image.jpeg)
 
 
