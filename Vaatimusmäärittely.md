@@ -115,7 +115,7 @@ Onko olemassa erilaisia tuoteversioita eri ympäristöihin, mitä?
 
   * Työpöytäversio ?
   * Mobiiliversio ?
-  * Kenttäversio  
+   
 
 ohjelmiston osa-alueita/lohkoja?
 
@@ -143,50 +143,13 @@ ohjelmiston osa-alueita/lohkoja?
 ### Asiakaspolku tuotten uudelleenasennus [asiakasprofiili_3] näkökulmasta
 
 * lorem ipsum
-* Blue Print-kuva ?
+* [ Blue print](https://www.lucidchart.com/publicSegments/view/eab9284a-bb56-40b0-bd3b-a09e18453af1/image.jpeg)
 
-
-## Tärkeimmät piirteet/ominaisuudet (Features)
-
-  * Kirjataan tärkeimmät ominaisuudet
-  * Mitä ovat oleelliset ominaiduudet ?
-  * [Tsekkaa MVP - Minimum Viable Product Features](https://en.wikipedia.org/wiki/Minimum_viable_product)
-
-### Ominaisuus 1
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 2
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 3
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
-
-### Ominaisuus 4
-
-  * Kuvaus
-  * Ominaisuuteen liittyvät vaatimukset ?
-  * UI-Näkymä ?
-  * Prototyyppi näkymä?
-  * Testauksessa huomioitavaa
 
 ## Käyttötapaukset
 
 ### Tärkeimmät käyttötapaukset kuvana
 
-![](https://www.lucidchart.com/publicSegments/view/6994e113-aa9d-4eeb-ab5d-edc605b604ef/image.png)
 
 ### Käyttötapaus 1
 
@@ -194,15 +157,12 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 2
 
-   * [Salasanan vaihto](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [Videopuhelu](https://camo.githubusercontent.com/85cba1acd44c717d92e18dc74398268551c209c8/687474703a2f2f692e696d6775722e636f6d2f313571314973542e706e67)
 
 ### Käyttötapaus 3
 
    * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
-### Käyttötapaus 4
-
-   * [Esimerkki4](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
 
 ## Riskit  (Risks)
 
