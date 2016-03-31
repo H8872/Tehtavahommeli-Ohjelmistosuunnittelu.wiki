@@ -1,38 +1,24 @@
-# Ominaisuus XXXXXXX
-Ominaisuuden vastuuhenkilö: Marko Polo
-Status (Ehdotus/Hyväksytty/Hylätty)
-Kuvaus
+# Ominaisuus Käyttöönotto
+* Ominaisuuden vastuuhenkilö: Mika Laine
+* Status (Ehdotus/Hyväksytty/Hylätty)
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
-# Käyttötapaukset (Use Cases)
-
-Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
-
-Use Case 1
-Use Case 2
-Alustavat käyttäjätarinat (User Storys)
-
-Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon
-Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa! #3
-Käyttöliittymänäkymä/mock
+### Kuvaus
+Käyttöönoton ominaisuus välilehti, löytyy eri alaotsakkeet yms mitkän liittyvät käyttöönottoon. 
 
 
+## Käyttötapaukset (Use Cases)
+[Use Case - Käyttöönotto](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Use-Case-K%C3%A4ytt%C3%B6%C3%B6notto)
 
-Ominaisuuteen liittyvät toiminnalliset vaatimukset
+## Käyttöliittymänäkymä/mock
+---
 
-Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-Tervehdysviesti on pääkäyttäjän muokattavissa
-Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
-Uuden tervehdysviestin generointi saa kestää < 0.5 s
-Ominaisuuteen liittyvät rajaukset
+## Ominaisuuteen liittyvät toiminnalliset vaatimukset
+[Vaatimukset](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Vaatimukset#Laine)
 
-Tervehdysviestin muodon on noudatettava standardia ZZZ123.1
-Testauksessa huomioitavaa:
+## Testitapaus
+[Testitapaus - Kirjautuminen](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Testitapaus---Kirjautuminen)
 
-Käyttäjäpalaute on otettava huomioon mahdollisimman aikaisessa vaiheessa
-Status/Aikataulu/Roadmap
-
-Status	
-Hyväksytty/ Hylätty
+| Status | |
+|:----:|:----:|
+| Hyväksytty/ Hylätty | - |
