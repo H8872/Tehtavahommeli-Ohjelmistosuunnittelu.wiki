@@ -11,6 +11,7 @@ Videopuhelun ominaisuus välilehti, löytyy eri alaotsakkeet yms mitkän liittyv
 
 ## Käyttöliittymänäkymä/mock
 [MOCK VIDEOPUHELU](https://ninjamock.com/Designer/Workplace)
+![Kuva](https://raw.githubusercontent.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/master/Mockkuva.png)
 
 
 ## Ominaisuuteen liittyvät toiminnalliset vaatimukset
