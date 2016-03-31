@@ -46,7 +46,7 @@ Toista seuraavat testiaskeleet
 
 ### Testin lopputilanne (End-State)
 
- - Kirjautuminen palveluun onnistuu ja videopuhelun pystyy suorittamaan. 
+ - Videopuhelun pystyy suorittamaan onnistuneesti. 
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
