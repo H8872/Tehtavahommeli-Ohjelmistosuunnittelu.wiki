@@ -2,6 +2,9 @@
 * Ominaisuuden vastuuhenkilö: Marko Karhunen
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
+### Kuvaus
+
+
 ## Käyttötapaukset (Use Cases)
 [Use Case - Videopuhelu](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Use-Case---Videopuhelu)
 
