@@ -105,4 +105,4 @@ Poikkeukset
 
 Lopputulos
 
-    Käyttäjä on kirjautunut sisään palveluun
+    Käyttäjä on soittanut videopuhelun
