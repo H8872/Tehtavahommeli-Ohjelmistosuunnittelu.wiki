@@ -35,40 +35,6 @@ Prosessi Videopuhelu
 
     - Puhelu suoritettu onnistuneesti. 
 
-##Kirjautuu sisään
-
-Yleiskuvaus kun Käyttäjä kirjautuu palveluun sisään
-
-Laatija Karhunen
-
-    Päiväys 31.3.-16
-    Prosessi Videopuhelu
-
-Käyttäjäroolit
-
-    rooli 1 Käyttäjä
-
-Esitiedot/Ehdot
-
-    1. Käyttäjä on rekisteröitynyt palveluun
-    2. Käyttäjällä on käytössään tietokone/älypuhelin.
-
-Käyttötapauksen kuvaus
-
-    0. Käyttäjä käynnistää ohjelman/apin
-    1. Ohjelma kysyy onko aikaisempaa tiliä
-    2. Käyttäjä valitsee 'on' ja antaa tilin sähköpostin ja salasanan
-    
-
-Poikkeukset
-
-    "0.": Käyttäjällä ei ole PetCapsule ohjelmaa > Käyttäjä asentaa ohjelman koneelle/puhelimelle
-    "2."a: Käyttäjä antaa väärän salasanan / unohtanut salasanan > Paina 'Unohtuiko salasana'-nappia ja anna tiliin sidottu sähköposti osoite
-    "2."b: Annettua sähköpostia ei ole sidottu mihinkään tiliin > Ohjelma ilmoittaa käyttäjälle, ja pyytää tarkastaamaan sähköpostin
-
-Lopputulos
-
-    Käyttäjä on kirjautunut sisään palveluun
 
 ##Soittaa videopuhelun
 
