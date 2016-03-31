@@ -3,6 +3,7 @@
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ### Kuvaus
+Videopuhelun ominaisuus välilehti, löytyy eri alaotsakkeet yms mitkän liittyvät videopuheluun. 
 
 
 ## Käyttötapaukset (Use Cases)
