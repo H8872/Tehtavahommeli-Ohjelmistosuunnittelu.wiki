@@ -157,7 +157,8 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 2
 
-     * [Videopuhelu](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Use-Case---Videopuhelu)
+[Videopuhelu](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Use-Case---Videopuhelu)
+    
 ![Videopuhelu](https://camo.githubusercontent.com/85cba1acd44c717d92e18dc74398268551c209c8/687474703a2f2f692e696d6775722e636f6d2f313571314973542e706e67)
 
 ### Käyttötapaus 3
