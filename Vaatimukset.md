@@ -14,19 +14,19 @@
 
 
 ##Karhunen
-- Vaatimus: Käyttäjä voi käyttää kirjautumiseen tietokonetta tai älypuhelinta
+- VaatimusID0005: Käyttäjä voi käyttää kirjautumiseen tietokonetta tai älypuhelinta
 > Ominaisuus: Kirjaudu sisään appsin tai verkkosivun kautta
 
-- Vaatimus: Käyttäjällä voi olla monta lemmikkiä samalla käyttäjätilillä
+- VaatimusID0006: Käyttäjällä voi olla monta lemmikkiä samalla käyttäjätilillä
 > Ominaisuus: Valitsee listalta haluamansa "kohteen"
 
-- Vaatimus: Käyttäjän kyettävä soittamaan videopuhelu
+- VaatimusID0007: Käyttäjän kyettävä soittamaan videopuhelu
 > Ominaisuus: Aloittaa puhelun painikkeesta
 
-- Vaatimus: Käyttäjän kyettävä lopettamaan videopuhelu
+- VaatimusID0008: Käyttäjän kyettävä lopettamaan videopuhelu
 > Ominaisuus: Lopettaa puhelun painikkeesta
 
-- Vaatimus: Käyttäjä voi kirjautua ulos jo kirjautuneella tilillä
+- VaatimusID0009: Käyttäjä voi kirjautua ulos jo kirjautuneella tilillä
  > Ominaisuus: Kirjaudu ulos
 
 ##Kuusjärvi
