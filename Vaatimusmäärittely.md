@@ -227,7 +227,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Prototyypin esittely
 
-   [Videopuhelu - Mock](https://ninjamock.com/s/HK11S)
+ [Videopuhelu](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Ominaisuudet-Videopuhelu)
 
 ### Toiminta kuvaus (Sequence Diagram)
 Videopuhelu
