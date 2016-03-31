@@ -238,28 +238,8 @@ ohjelmiston osa-alueita/lohkoja?
    * [Esimerkki elävästä elämästä](https://confluence.csc.fi/display/OPHPALV/Koodistopalvelun+tekninen+dokumentaatio)
 
 
-
-
-### Luokkaehdokkaat (Class proposal)
-
-  * Yleensä osa tarkempaa suunnittelua
-  * Voidaan viitata linkeillä...
-
-  * Tunnistetut luokkaehdokkaat
-
-![](https://www.lucidchart.com/publicSegments/view/16b2b5a7-f349-48bf-8efb-594521131e09/image.png)
-
-### Luokkamalli (Class Diagram)
-
-  * Ainoastaan karkea kuvaus tarpeen ?
-
-![](https://www.lucidchart.com/publicSegments/view/c680dd6c-6e68-43b7-bf6c-421bbe21a17c/image.png)
-
 ### Toiminta kuvaus (Sequence Diagram)
-
-  * Sekvenssikuvalla on aika kätevä esittää muutakin
-
-![](https://en.wikipedia.org/wiki/File:CheckEmail.svg)
+![Videopuhelu sekvenssi](https://www.lucidchart.com/publicSegments/view/a1e5a9df-511a-46e3-a5e5-6beef9e2c9e9/image.jpeg)
 
 ### Sijoittelunäkymä (Deployment diagram
 
