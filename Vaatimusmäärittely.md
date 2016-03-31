@@ -239,6 +239,7 @@ ohjelmiston osa-alueita/lohkoja?
 
 
 ### Toiminta kuvaus (Sequence Diagram)
+Videopuhelu
 ![Videopuhelu sekvenssi](https://www.lucidchart.com/publicSegments/view/a1e5a9df-511a-46e3-a5e5-6beef9e2c9e9/image.jpeg)
 
 ### Sijoittelunäkymä (Deployment diagram
