@@ -18,5 +18,6 @@ Kuvaus
 ## Testitapaus
 [Testitapaus - Videopuhelu](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Testitapaus-Videopuhelu)
 
-Status	
-Hyväksytty/ Hylätty
+| Status | |
+|:----:|:----:|
+| Hyväksytty/ Hylätty | - |
