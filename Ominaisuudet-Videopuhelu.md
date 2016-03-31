@@ -2,9 +2,7 @@
 * Ominaisuuden vastuuhenkilö: Marko Polo
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
-# Käyttötapaukset (Use Cases)
-
-## Use Case 1
+## Käyttötapaukset (Use Cases)
 [Use Case - Videopuhelu](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Use-Case---Videopuhelu)
 
 ## Käyttöliittymänäkymä/mock
