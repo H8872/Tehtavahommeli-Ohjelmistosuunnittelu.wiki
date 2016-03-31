@@ -1,5 +1,5 @@
 # Ominaisuus Videopuhelu
-* Ominaisuuden vastuuhenkilö: Marko Polo
+* Ominaisuuden vastuuhenkilö: Marko Karhunen
 * Status (Ehdotus/Hyväksytty/Hylätty)
 
 ## Käyttötapaukset (Use Cases)
