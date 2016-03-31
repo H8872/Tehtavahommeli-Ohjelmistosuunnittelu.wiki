@@ -153,7 +153,8 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Käyttötapaus 1
 
-   * [Rekisteröityminen](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/kayttotapauskuvauksen-pohja.md)
+   * [käyttöönotto](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Use-Case-K%C3%A4ytt%C3%B6%C3%B6notto)
+![käyttöönotto](https://camo.githubusercontent.com/7cd875fca2ffb1e5af58469060a234246d792461/68747470733a2f2f7777772e6c7563696463686172742e636f6d2f7075626c69635365676d656e74732f766965772f36383764336163612d646138642d346330612d623764302d3966633161363038663362392f696d6167652e6a706567)
 
 ### Käyttötapaus 2
 
