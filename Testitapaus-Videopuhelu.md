@@ -33,7 +33,7 @@ Toista seuraavat testiaskeleet
  2. Kirjaudu sisään
  3. Kirjaudu ulos palvelusta
  4. Mene kohtaan videopuhelu
- 5. Aloita puhelu/lopeta puhelu, testatana toimiiko oikein. 
+ 5. Aloita puhelu/lopeta puhelu, testataan toimiiko oikein. 
 
 ### Huomioitava testin aikana
 
