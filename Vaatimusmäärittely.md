@@ -223,8 +223,8 @@ ohjelmiston osa-alueita/lohkoja?
 
 ### Prototyypin esittely
 
-   * Linkit prototyyppi ympäristöön
-   * Tarvittavat tiedot prototyypin tarkasteluun
+   [Videopuhelu - Mock](https://ninjamock.com/s/HK11S)
+   
 
 
 ## Palvelun/ohjelmiston arkkitehtuuri
