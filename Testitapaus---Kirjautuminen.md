@@ -33,7 +33,6 @@ Toista seuraavat testiaskeleet
  2. Kirjaudu sisään
  3. Kirjaudu ulos palvelusta
  4. Anna väärä tilin tunnus ja random salasana
- 5. 
 
 ### Huomioitava testin aikana
 
