@@ -44,7 +44,7 @@ Ryhmä KossuAlbert8872
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
-* Blue Print-kuva ?
+![](https://www.lucidchart.com/publicSegments/view/b8ee2c08-412e-49fb-a13d-5be60e0fb437/image.jpeg)
 
 
 ### Asiakaspolku videopuhelun suorittaminen [asiakasprofiili_3] näkökulmasta
