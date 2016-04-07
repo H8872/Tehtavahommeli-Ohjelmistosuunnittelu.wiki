@@ -37,6 +37,7 @@ Toista seuraavat testiaskeleet
 ### Huomioitava testin aikana
 
  * *Huomioi:* Kirjautumisen aikana näyttö ei välky
+ * *Huomioi:* Kirjautumisessa kestää max. 3 sek
  * *Huomioi:* Lokalisaatio ja kellon aika ovat samat kuin käyttäjän aiemin valitsemat.
  * *Huomioi:* Tervetuloviesti ilmestyy välittömästi (alle 1s)
 
