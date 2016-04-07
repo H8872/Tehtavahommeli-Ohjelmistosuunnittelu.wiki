@@ -1,7 +1,8 @@
-##Soittaa videopuhelun
+
 
 ![](http://i.imgur.com/15q1IsT.png)
 
+##Soittaa videopuhelun
 Yleiskuvaus käyttäjän suorittamasta videopuhelusta päätelaitteiden välillä. 
 
 Laatija KihtiKarhunen
