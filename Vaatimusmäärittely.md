@@ -41,11 +41,6 @@ Ryhmä KossuAlbert8872
 
 ![](http://s14.postimg.org/4845gnfq9/Palvelupolku.png)
 
-Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
-
-  *  [Mikä ihmeen palvelupolku](https://www.google.fi/search?q=palvelupolku&espv=2&biw=1626&bih=843&site=webhp&tbm=isch&tbo=u&source=univ&sa=X&ved=0ahUKEwjU3Kn22pnKAhWDWywKHWrDB-wQsAQIHA)
-
-
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
