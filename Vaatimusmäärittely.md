@@ -39,7 +39,7 @@ Ryhmä KossuAlbert8872
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
-![](http://postimg.org/image/gzibn5pi5/)
+![](http://s14.postimg.org/4845gnfq9/Palvelupolku.png)
 
 Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edustajia
 
