@@ -48,4 +48,5 @@ Toista seuraavat testiaskeleet
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 PASS Laillinen kirjautuminen onnistui ja laiton epäonnistui
+
 FAIL Laillinen kirjautuminen onnistui tai laiton onnistui
