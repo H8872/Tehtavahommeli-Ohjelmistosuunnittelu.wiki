@@ -122,7 +122,7 @@ Ryhmä KossuAlbert8872
 
 # Käyttöliittymä prototyyppi
 
-Videopuhelu  
+
 
  ![Prototyyppi-Videopuhelu](https://raw.githubusercontent.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/master/Mockkuva.png)
 
