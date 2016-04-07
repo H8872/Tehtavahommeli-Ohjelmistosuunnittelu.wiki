@@ -1,4 +1,4 @@
-# Videopuhelu
+##Soittaa videopuhelun
 
 ![](http://i.imgur.com/15q1IsT.png)
 
@@ -36,5 +36,5 @@ Prosessi Videopuhelu
     - Puhelu suoritettu onnistuneesti. 
 
 
-##Soittaa videopuhelun
+
 
