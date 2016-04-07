@@ -104,12 +104,12 @@ Käyttötapauksen kuvaus
     1. Käyttäjä haluaa muuttaa lemmikin tai omia tietojaan
     2. Käyttäjä menee omaan profiiliinsa ja painaa "Muuta tietoja"-nappia
     3. Käyttäjä muuttaa tietoja
-    4. Käyttäjä painaa "Tallenna"-nappia ja käyttäjää pyydetään todistamaan itsensä esim. turvakysymyksellä
+    4. Käyttäjä painaa "Tallenna"-nappia ja käyttäjää pyydetään todentamaan itsensä esim. turvakysymyksellä
     5. Käyttäjän tiedot tallennetaan ja Käyttäjä siirretään automaattisesti omaan profiiliinsa
 
 Poikkeukset
 
-    "4.": Käyttäjä ei pysty todistamaan itesään
+    "4.": Käyttäjä ei pysty todentamaan itesään
      - Tietoja ei tallenneta, ja pyydetään ottamaan yhteyttä tukeen jos ongelma jatkuu
 
 Lopputulos
