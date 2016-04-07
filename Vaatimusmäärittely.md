@@ -132,14 +132,3 @@ Käyttöönotto
 Videopuhelu
 ![Videopuhelu sekvenssi](https://www.lucidchart.com/publicSegments/view/a1e5a9df-511a-46e3-a5e5-6beef9e2c9e9/image.jpeg)
 
-
-### Tunnistetut riskit ja testikohtee
-
-  * Riski -> Testaustarve
-  * Vaatimus -> Testaustarve
-
-
-### Priorisointi 
-
-
-  * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
