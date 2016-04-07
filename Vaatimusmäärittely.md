@@ -35,7 +35,7 @@ Ryhmä KossuAlbert8872
 
 ## Sidosryhmäkartta (Stakeholder map)
 
-![](http://i.imgur.com/mftBDSP.png)
+![](http://i.imgur.com/5tBwPVB.png)
 
 ## Yleinen palvelun asiakaspolku (General Customer Journey)
 
