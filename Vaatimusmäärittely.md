@@ -56,13 +56,10 @@ Sisällysluettelo ?
 
 ## Asiakasprofiilit (Customer Profiles)
 
-Esimerkkejä! korvatkaa
-
   * Asiakas 1, Jakke Pekkeri 22, työtön sosionomi, eri paikkakunnat kavereiden rahoilla
   * Asiakas 2, Johtaja Timppa, 95, OKM, ELY-keskus, KS-Liitto, asuu kaupungin vanhainkodissa (erityisasiantuntija)
   * Asiakas 3, Martta DryWater 56, ikuinen opiskelija 
 
-Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
   * [Linkki asiakasprofiiliin 1](profiili 1)
   * [Linkki asiakasprofiiliin 2](profiili 3)
