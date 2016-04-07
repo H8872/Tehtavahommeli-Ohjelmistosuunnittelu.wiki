@@ -5,13 +5,15 @@
 ### Kuvaus
 Käyttöönoton ominaisuus välilehti, löytyy eri alaotsakkeet yms mitkän liittyvät käyttöönottoon. 
 
+## User Story
+- Käyttäjänä haluan että voin käyttää halutessani kännykkää kirjautumiseen, koska en aina pääse tietokoneelle
+- Käyttäjänä haluan että voin palata vanhemmalle tilille, ettei minun tarvitse aina kirjoittaa tietojani uudestaan
 
 ## Käyttötapaukset (Use Cases)
 [Use Case - Käyttöönotto](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Use-Case-K%C3%A4ytt%C3%B6%C3%B6notto)
 
 ## Käyttöliittymänäkymä/mock
 ---
-
 
 ## Ominaisuuteen liittyvät toiminnalliset vaatimukset
 [Vaatimukset](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Vaatimukset#Laine)
