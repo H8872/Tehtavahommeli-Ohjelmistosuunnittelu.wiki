@@ -114,6 +114,7 @@ Ryhmä KossuAlbert8872
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
+[Vaatimukset - Välilehti](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Vaatimukset)
 
 # Käyttöliittymä prototyyppi
 
