@@ -44,7 +44,7 @@ Ryhmä KossuAlbert8872
 
 ### Asiakaspolku käytöönotto [asiakasprofiili_1] näkökulmasta
 
-![](https://www.lucidchart.com/publicSegments/view/b8ee2c08-412e-49fb-a13d-5be60e0fb437/image.jpeg)
+![](https://www.lucidchart.com/publicSegments/view/cac45983-6c41-4dc8-971b-b9ebc4bacd98/image.png)
 
 
 ### Asiakaspolku videopuhelun suorittaminen [asiakasprofiili_3] näkökulmasta
