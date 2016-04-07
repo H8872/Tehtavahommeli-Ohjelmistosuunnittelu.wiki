@@ -125,7 +125,7 @@ Ryhmä KossuAlbert8872
 
 ### Prototyypin esittely
 
- [Videopuhelu](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Ominaisuudet-Videopuhelu)
+ ![Prototyyppi-Videopuhelu](https://raw.githubusercontent.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/master/Mockkuva.png)
 
 ### Toiminta kuvaus (Sequence Diagram)
 Videopuhelu
