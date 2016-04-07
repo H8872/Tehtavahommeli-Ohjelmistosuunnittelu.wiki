@@ -5,7 +5,7 @@
 ### Kuvaus
 Käyttöönoton ominaisuus välilehti, löytyy eri alaotsakkeet yms mitkän liittyvät käyttöönottoon. 
 
-## User Story
+### User Story
 - Käyttäjänä haluan että voin käyttää halutessani kännykkää kirjautumiseen, koska en aina pääse tietokoneelle
 - Käyttäjänä haluan että voin palata vanhemmalle tilille, ettei minun tarvitse aina kirjoittaa tietojani uudestaan
 
