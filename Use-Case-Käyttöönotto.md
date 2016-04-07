@@ -101,14 +101,16 @@ Esitiedot/Ehdot
 
 Käyttötapauksen kuvaus
 
-    0. 
-    
+    1. Käyttäjä haluaa muuttaa lemmikin tai omia tietojaan
+    2. Käyttäjä menee omaan profiiliinsa ja painaa "Muuta tietoja"-nappia
+    3. Käyttäjä muuttaa tietoja
+    4. Käyttäjä painaa "Tallenna"-nappia ja käyttäjää pyydetään todistamaan itsensä esim. turvakysymyksellä
+    5. Käyttäjän tiedot tallennetaan ja Käyttäjä siirretään automaattisesti omaan profiiliinsa
 
 Poikkeukset
 
-    "0.": Käyttäjällä ei ole PetCapsule ohjelmaa > Käyttäjä asentaa ohjelman koneelle/puhelimelle
-    "2."a: Käyttäjä antaa väärän salasanan / unohtanut salasanan > Paina 'Unohtuiko salasana'-nappia ja anna tiliin sidottu sähköposti osoite
-    "2."b: Annettua sähköpostia ei ole sidottu mihinkään tiliin > Ohjelma ilmoittaa käyttäjälle, ja pyytää tarkastaamaan sähköpostin
+    "4.": Käyttäjä ei pysty todistamaan itesään
+     - Tietoja ei tallenneta, ja pyydetään ottamaan yhteyttä tukeen jos ongelma jatkuu
 
 Lopputulos
 
