@@ -5,6 +5,8 @@
 ### Kuvaus
 Videopuhelun ominaisuus välilehti, löytyy eri alaotsakkeet yms mitkän liittyvät videopuheluun. 
 
+### User Story
+Käyttäjänä haluan, että lemmikille videopuhelun soittaminen on vaivatonta helppoa ja nopeasti tehtyä. Ettei aikaa valu hukkaan ihmetellessä teknisiä vermeitä. Haluan että voin esim junassa istuessa kännykän avulla soittaa puhelun, eli älypuhelun softa löytyy. Mikäli olen kotona yms, niin haluan että voin saman tehdä läppärillä. Helppous ja vaivattomuus kaiken a ja o.
 
 ## Käyttötapaukset (Use Cases)
 [Use Case - Videopuhelu](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Use-Case---Videopuhelu)
