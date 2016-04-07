@@ -31,7 +31,7 @@ Palvelu saavutettavissa, kirjautumistunnus luotu
 Toista seuraavat testiaskeleet
  1. Anna rekisteröityneen tilin tunnus ja salasana
  2. Kirjaudu sisään
- 3. Kirjaudu ulos palvelusta
+ 3. Kirjaudu ulos palvelusta ja kirjautuu uudelleen sisään
  4. Mene kohtaan videopuhelu
  5. Aloita puhelu/lopeta puhelu, testataan toimiiko oikein. 
 
