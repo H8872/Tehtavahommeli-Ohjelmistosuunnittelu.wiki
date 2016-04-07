@@ -11,7 +11,6 @@
  > Ominaisuus: Vaihda unohtunut salasana
 
 - VaatimusID0004: Käyttäjä voi käyttää rekisteröitymiseen tietokonetta tai älypuhelinta
-- Vaatimus: Käyttäjällä voi olla monta lemmikkiä samalla käyttäjätilillä
 
 
 
@@ -24,6 +23,8 @@
 
 - VaatimusID0007: Käyttäjän kyettävä soittamaan videopuhelu
 > Ominaisuus: Aloittaa puhelun painikkeesta
+
+> [Testitapaus ID:0002 : Videopuhelu](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Testitapaus-Videopuhelu)
 
 - VaatimusID0008: Käyttäjän kyettävä lopettamaan videopuhelu
 > Ominaisuus: Lopettaa puhelun painikkeesta
