@@ -24,7 +24,7 @@
 - VaatimusID0007: Käyttäjän kyettävä soittamaan videopuhelu
  > Ominaisuus: Aloittaa puhelun painikkeesta
  
- > [Testitapaus ID:0002 : Videopuhelu](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Testitapaus-Videopuhelu)
+ > [Testitapaus ID:0002 : Videopuhelu](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Testitapaus-Videopuhelu#testitapaus-id---tcid0002)
 
 - VaatimusID0008: Käyttäjän kyettävä lopettamaan videopuhelu
 > Ominaisuus: Lopettaa puhelun painikkeesta
