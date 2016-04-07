@@ -58,11 +58,6 @@ Esitiedot/Ehdot
     5. Käyttäjä valitsee listasta halutun "kohteen" ja aloittaa videopuhelun
     6. Käyttäjä päättää puhelun painikkeesta lopeta puhelu.
 
-Käyttötapauksen kuvaus
-
-    0. 
-    
-
 Poikkeukset
 
     "0.": Käyttäjällä ei ole PetCapsule ohjelmaa > Käyttäjä asentaa ohjelman koneelle/puhelimelle
