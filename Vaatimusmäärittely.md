@@ -169,27 +169,11 @@ ohjelmiston osa-alueita/lohkoja?
 Videopuhelu
 ![Videopuhelu sekvenssi](https://www.lucidchart.com/publicSegments/view/a1e5a9df-511a-46e3-a5e5-6beef9e2c9e9/image.jpeg)
 
-### Sijoittelunäkymä (Deployment diagram
-
-  * Vaatimusmäärittelyssä tämä saattaa olla yksi hyödyllisimpiä UML-kuvauksia ?
-  * Miten ohjelmisto/palvelu tulee karkeasti toimimaan osana vanhaa totetutusta..
-  * Miten olemassa oleva järjestelmä tulee karkeasti toimimaan
-
-![](https://www.lucidchart.com/publicSegments/view/6f727a36-f880-4dca-b5ac-133f6f860697/image.png)
-
-
-## Riskiperustainen esi-testaussuunnitelma
 
 ### Tunnistetut riskit ja testikohtee
 
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
-
-
-##  Julkaisusuunnitelma ja priorisointi
-
-Julkaisujärjestys ei aina ole lineaarinen. [Ks. Kriittinen polku](https://fi.wikipedia.org/wiki/Kriittinen_polku)
-Joskus se saattaa tuntua siltä: [Release Plan](https://wiki.documentfoundation.org/ReleasePlan)
 
 
 Toiminnallisuudet ja toteuttamisjärjestys
@@ -205,18 +189,3 @@ Toiminnallisuudet ja toteuttamisjärjestys
 
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
-
-
-## Standardit ja lähteet
-
-  * ISTQB
-  * IPMA
-  * etc..
-
-
-
-# Lähteet
-
-# Lähteitä
-
-  * https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
