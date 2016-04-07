@@ -57,13 +57,13 @@ Sisällysluettelo ?
 ## Asiakasprofiilit (Customer Profiles)
 
   * Asiakas 1, Jakke Pekkeri 22, työtön sosionomi, eri paikkakunnat kavereiden rahoilla
-  * [Linkki asiakasprofiiliin 1](profiili 1)
+  -[Linkki asiakasprofiiliin 1](profiili 1)
 
   * Asiakas 2, Johtaja Timppa, 95, OKM, ELY-keskus, KS-Liitto, asuu kaupungin vanhainkodissa (erityisasiantuntija)
-  * [Linkki asiakasprofiiliin 2](profiili 3)
+  - [Linkki asiakasprofiiliin 2](profiili 3)
 
   * Asiakas 3, Martta DryWater 56, ikuinen opiskelija 
-  * [Linkki asiakasprofiiliin 3](profiili 2)
+  - [Linkki asiakasprofiiliin 3](profiili 2)
 
 
 
