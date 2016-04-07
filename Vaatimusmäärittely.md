@@ -24,7 +24,7 @@ Ryhmä KossuAlbert8872
 ## Asiakasprofiilit (Customer Profiles)
 
   * Asiakas 1, Jakke Pekkeri 22, työtön sosionomi, eri paikkakunnat kavereiden rahoilla
-  [Linkki asiakasprofiiliin 1](profiili 1)
+  [https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/profiili-1-(Jakke-Pekkeri)](profiili 1)
 
   * Asiakas 2, Johtaja Timppa, 95, OKM, ELY-keskus, KS-Liitto, asuu kaupungin vanhainkodissa (erityisasiantuntija)
   [Linkki asiakasprofiiliin 2](profiili 3)
