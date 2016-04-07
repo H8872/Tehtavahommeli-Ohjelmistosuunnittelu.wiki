@@ -4,6 +4,7 @@
 
 - VaatimusID0002: Käyttäjä voi kirjautua sisään jo rekisteröityneellä tilillä
  > Ominaisuus: Kirjaudu sisään
+
  >  [Testitapaus ID : 0001 : Kirjautuminen](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Testitapaus---Kirjautuminen#testitapaus-id---tcid0001)
 
 - VaatimusID0003: Käyttäjä voi vaihtaa unohtuneen salasanan sähköpostin kautta 
