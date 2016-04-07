@@ -59,9 +59,6 @@ Käydään läpi asiakaspolku, jossa käytetään nimettyjä sidosryhmien edusta
 
 ## Käyttötapaukset
 
-### Tärkeimmät käyttötapaukset kuvana
-
-
 ### Käyttötapaus 1
 
 [käyttöönotto](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Use-Case-K%C3%A4ytt%C3%B6%C3%B6notto)
