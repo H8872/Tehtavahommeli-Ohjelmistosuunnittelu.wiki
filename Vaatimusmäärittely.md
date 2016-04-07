@@ -119,11 +119,6 @@ Ryhmä KossuAlbert8872
 
   * Miten taulukoita luetaan: P1 = Erittäin tärkeä, P3 = Oleellinen, P5 = Triviaali
 
-### Käytettävyys
-
-  * Mitä on otettava huomioon ?
-  * Asiakkaan toiveet ?
-  * Teknologiset osa-alueet/asiat, jotka vaikuttavat käytettävyyteen?
 
 # Käyttöliittymä prototyyppi
 
