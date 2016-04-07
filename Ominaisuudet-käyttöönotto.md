@@ -15,6 +15,13 @@ Käyttöönoton ominaisuus välilehti, löytyy eri alaotsakkeet yms mitkän liit
 
 ## Ominaisuuteen liittyvät toiminnalliset vaatimukset
 [Vaatimukset](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Vaatimukset#Laine)
+- VaatimusID0001: Käyttäjän pitää tehdä oma tili, jotta voi käyttää PetCapsulen ominaisuuksia
+
+- VaatimusID0002: Käyttäjä voi kirjautua sisään jo rekisteröityneellä tilillä
+
+- VaatimusID0003: Käyttäjä voi vaihtaa unohtuneen salasanan sähköpostin kautta 
+
+- VaatimusID0004: Käyttäjä voi käyttää rekisteröitymiseen tietokonetta tai älypuhelinta
 
 ## Testitapaus
 [Testitapaus - Kirjautuminen](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Testitapaus---Kirjautuminen)
