@@ -22,9 +22,9 @@
 > Ominaisuus: Valitsee listalta haluamansa "kohteen"
 
 - VaatimusID0007: Käyttäjän kyettävä soittamaan videopuhelu
-> Ominaisuus: Aloittaa puhelun painikkeesta
-
-> [Testitapaus ID:0002 : Videopuhelu](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Testitapaus-Videopuhelu)
+ > Ominaisuus: Aloittaa puhelun painikkeesta
+ 
+ > [Testitapaus ID:0002 : Videopuhelu](https://github.com/H8872/Tehtavahommeli-Ohjelmistosuunnittelu/wiki/Testitapaus-Videopuhelu)
 
 - VaatimusID0008: Käyttäjän kyettävä lopettamaan videopuhelu
 > Ominaisuus: Lopettaa puhelun painikkeesta
