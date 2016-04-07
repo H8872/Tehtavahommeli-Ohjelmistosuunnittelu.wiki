@@ -11,6 +11,12 @@
 ### Testin kuvaus
 
 Tarkista että kirjautuminen toimii oikein
+### Liittyvät vaatimukset
+
+- VaatimusID0001: Käyttäjän pitää tehdä oma tili, jotta voi käyttää PetCapsulen ominaisuuksia
+- VaatimusID0002: Käyttäjä voi kirjautua sisään jo rekisteröityneellä tilillä
+- VaatimusID0003: Käyttäjä voi vaihtaa unohtuneen salasanan sähköpostin kautta 
+- VaatimusID0004: Käyttäjä voi käyttää rekisteröitymiseen tietokonetta tai älypuhelinta
 
 ### Testin tavoite
 
