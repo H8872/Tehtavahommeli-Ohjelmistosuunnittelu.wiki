@@ -49,7 +49,7 @@ Ryhmä KossuAlbert8872
 
 ### Asiakaspolku videopuhelun suorittaminen [asiakasprofiili_3] näkökulmasta
 
-![](https://www.lucidchart.com/publicSegments/view/eab9284a-bb56-40b0-bd3b-a09e18453af1/image.jpeg)
+![](http://i.imgur.com/eX1j3yF.png)
 
 
 ## Käyttötapaukset
