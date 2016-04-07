@@ -53,39 +53,14 @@ Sisällysluettelo ?
 | Esi-katselmointi | 25.2.2017 | |  | P1 |
 | Vaatimusmäärittely luovutetaan | 28.2.2017 | 12.2.2017 |  | P1 |
 
-## Palvelun/ohjelmiston tunnistetut sidosryhmät ja asiakkaat (Stakeholders and customers) 
-
-
-### Sidosryhmät (Stakeholders)
-
-![](https://www.lucidchart.com/publicSegments/view/efc46bbf-f421-4ffd-9fd3-58d6fe98008b/image.png)
-
-* https://en.wikipedia.org/wiki/Stakeholder_analysis
-* [Mikä ihmeen sidosryhmä?](https://fi.wikipedia.org/wiki/Sidosryhm%C3%A4)
-* Kuka on kiinnostunut tuotteesta tai kenellä on sanansa sanottavana liittyen tuotteen kehittämiseen ?
-
-Sidosryhmät (esimerkkejä)
-
-* [Linkki sidosryhmän omaan sivuun]()
-* Mungo consulting Oy, Palvelun tarjoaja
-* RahoittajaA, yrityksen osakas, Bankoman Oy, osakkeen omistaja 55 %
-* RahoittajaB, Yrityksen osakas, Mauri Bosse, omistaa 5 %
-* TuotantotiimiA, em. yrityksen työntekijät, Kalle, Kille, Pelle ja Pöppö
-* SuurAsiakasA, NordMan Oy, yritysasiakas
-* SuurAsiakasB, Bill Cates Ikkunatehdas, yritysasiakas
-* Bad Man, kiusantekijä
-* Snake Consulting Oy, kilpailija
-
-Tunnistetut asiakasprofiilit 
 
 ## Asiakasprofiilit (Customer Profiles)
 
 Esimerkkejä! korvatkaa
 
-  * Asiakas 1, Jarno Purnu, 28, B2B projektimyyjänä KS-Wastemanagement jätepalvelussa, eri paikkakunnat (tradenomi)
-  * Asiakas 2, Simo Selin, 55, OKM, ELY-keskus, KS-Liitto, asuu kaupungissa (erityisasiantuntija)
-  * Asiakas 3, Siiri Koikkalainen 99, suurmummo, Hankasalmi, (Sokea)
-
+  * Asiakas 1, Jakke Pekkeri 22, työtön sosionomi, eri paikkakunnat kavereiden rahoilla
+  * Asiakas 2, Johtaja Timppa, 95, OKM, ELY-keskus, KS-Liitto, asuu kaupungin vanhainkodissa (erityisasiantuntija)
+  * Asiakas 3, Martta DryWater 56, ikuinen opiskelija 
 
 Voi olla toisaalta järkevää luoda oma sivu jokaiselle asiakasprofiileille..
 
